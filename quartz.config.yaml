@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: github.com/forgeofsvarog/BlackGatesNotes.git
+  baseUrl: forgeofsvarog.github.io/BlackGatesNotes
   ignorePatterns:
     - private
     - templates

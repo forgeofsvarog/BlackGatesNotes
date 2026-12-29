@@ -8,7 +8,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: quartz.jzhao.xyz
+  baseUrl: forgeofsvarog.github.io/BlackGatesNotes
   ignorePatterns:
     - private
     - templates
