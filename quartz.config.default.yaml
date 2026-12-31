@@ -1,14 +1,14 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: The Black Gates
-  pageTitleSuffix: "Black Gates Campaign Notes"
+  pageTitle: Quartz 5
+  pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
   prefetch: viewport
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: forgeofsvarog.github.io/BlackGatesNotes
+  baseUrl: quartz.jzhao.xyz
   ignorePatterns:
     - private
     - templates
