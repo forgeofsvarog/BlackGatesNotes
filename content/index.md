@@ -1,8 +1,7 @@
 ---
 draft: "false"
-title: Communal Notes Archive
+title: <- CLICK TITLE TO RETURN HERE
 ---
-# How To Use This
 
 ## What Notes Get In
 Being for communal notes, this archive will be for information which is broadly or specifically known to the whole party.  I will be taking notes (explained below) of everything I hear as a player and trying to maintain these notes as openly known canon, thus excluding things which are only known to or were only witnessed by specific characters.
@@ -18,8 +17,8 @@ Navigation comes in three basic forms, though one is largely superior and the ot
 
 ## Relations
 A simple explanation on how connections are formed:
-- **Tags** are for weak relations.  Anything vaguely related to a subject, topic, or entity (being any in-universe person, place, or thing) can be found under the same tag
-- **Links** directly connect a note to another, for strong relations.  It's what it sounds like - A note linked directly to another implies there is a direct connection rather than a subject-level similarity.  This makes graph view more useful, as it makes information viewable based on direct relevance.
+- **Weak relations** use tags.  Anything vaguely related to a subject, topic, or entity (being any in-universe person, place, or thing) can be found under the same tag
+- **Strong relations** directly connect a note to another, for strong relations.  It's what it sounds like - A note linked directly to another implies there is a direct connection rather than a subject-level similarity.  This makes graph view more useful, as it makes information viewable based on direct relevance.
 
 ## How Notes Are Added
 1. A session is written down in note form to capture as much of what went on as possible, in chronological fashion
