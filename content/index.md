@@ -2,7 +2,9 @@
 draft: "false"
 title: <- CLICK TITLE TO RETURN HERE
 ---
-
+## Quicklinks
+### Player Characters
+[[Wendell Friere]] [[Odile Marchand]]
 ## What Notes Get In
 Being for communal notes, this archive will be for information which is broadly or specifically known to the whole party.  I will be taking notes (explained below) of everything I hear as a player and trying to maintain these notes as openly known canon, thus excluding things which are only known to or were only witnessed by specific characters.
 
