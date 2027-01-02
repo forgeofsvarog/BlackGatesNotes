@@ -18,7 +18,7 @@ Navigation comes in three basic forms, though one is largely superior and the ot
 
 - **Folder structure** - In the left panel is a traditional folder menu.  Efforts to maintain this for usability will only be continued if requested, as it's the least efficient to implement and use
 - **Search** - The most powerful, because it can search by tag.  Tags can be nested; so you can search 'dogs' for all notes about dogs, or search 'dogs/rover' for all notes specifically about a dog named Rover.  Bare in mind, tags need a hashtag; they're not being used in this readme to avoid false positives.  Because of this feature I can use a 'search don't sort' protocol, preventing any movement of notes into specific places.  By simply sorting by tags, the tags effectively act as folders and reduce overhead on the workflow of actually maintaining notes for everyone.
-- **Graph view** - At the bottom of any note (page), you'll see a little network interface, showing a visual representation of how notes are connected.  While many who use Quartz (and Obsidian, the note taking software used on my side which Quartz is made to imitate) might suggest this is entirely 'gimmicky', it can be a useful way to explore lots of interconnected notes depending on how the notes are organized.
+- **Graph view** - At the right side of any note (page), you'll see a little network interface, showing a visual representation of how notes are connected.  While many who use Quartz (and Obsidian, the note taking software used on my side which Quartz is made to imitate) might suggest this is entirely 'gimmicky', it can be a useful way to explore lots of interconnected notes depending on how the notes are organized.
 
 ## Relations
 A simple explanation on how connections are formed:
