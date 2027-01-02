@@ -1,7 +1,8 @@
 ---
 draft: "false"
-title: <- CLICK TITLE TO RETURN HERE
+title: README
 ---
+<- Click title to return here
 ## Quicklinks
 ### Player Characters
 - [[Wendell Friere]]
