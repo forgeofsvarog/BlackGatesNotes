@@ -6,6 +6,8 @@ title: <- CLICK TITLE TO RETURN HERE
 ### Player Characters
 - [[Wendell Friere]]
 - [[Odile Marchand]]
+- [[Mara Mortimer]]
+- [[Iris Thorne]]
 ## What Notes Get In
 Being for communal notes, this archive will be for information which is broadly or specifically known to the whole party.  I will be taking notes (explained below) of everything I hear as a player and trying to maintain these notes as openly known canon, thus excluding things which are only known to or were only witnessed by specific characters.
 
@@ -28,7 +30,7 @@ A simple explanation on how connections are formed:
 2. Session notes, being basically just a big synopsis, are then 'refracted' - Broken down into individual points, to sort specific events, and entities of importance
 3. Since all the notes are created on my side within the software, all I have to do is make sure the notes are standardized to maintain the above principles and publish.
 
-Step 1 happens mostly during and after session, though processing into notes to be displayed here may take several hours.  Furthermore, once any changes are published, it will usually take 5-10 minutes for them to show live.  If you're expecting changes which are not currently shown, wait a little while and check again.
+Step 1 happens mostly during and after session, though processing into notes to be displayed here may take several hours.  Furthermore, once any changes are published, it will usually take 5-10 minutes for them to show live.  If you're expecting changes which are not currently shown, wait a little while and check again **or check if I have unpublished changes, you might just be waiting on something I haven't pushed to the site yet**
 
 It goes without saying that taking notes properly for a whole party is a lot of effort, so I appreciate patience in my efforts to maintain this.  It's also possible for others to submit notes if I miss something crucial.
 
